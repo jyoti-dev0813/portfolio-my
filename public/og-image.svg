@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Jyoti Agarwal portfolio preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#120c0a"/>
+      <stop offset="100%" stop-color="#3a1d14"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="930" cy="250" r="150" fill="none" stroke="#f0c36a" stroke-width="2" opacity="0.7"/>
+  <circle cx="930" cy="250" r="90" fill="#ff6a3d" opacity="0.18"/>
+  <text x="80" y="250" fill="#f0c36a" font-family="Georgia, serif" font-size="28" letter-spacing="6">PORTFOLIO</text>
+  <text x="80" y="330" fill="#fff7ee" font-family="Georgia, serif" font-size="64">Jyoti Agarwal</text>
+  <text x="80" y="390" fill="#f3e4d4" font-family="Arial, sans-serif" font-size="26">Full-Stack Developer &amp; Creative Digital Professional</text>
+</svg>
